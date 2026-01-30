@@ -1,0 +1,64 @@
+.dashboard-title {
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: rgba(186, 81, 18, 1);
+  font-size: 28px;
+  padding-left: 10px;
+  padding-top : 10px;
+}
+
+.job-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 12px;
+}
+
+.job-table tr {
+  background-color: #ffffff;
+}
+
+.job-table tr.alt-row {
+  background-color: #f3f4f6;
+}
+
+.job-table td {
+  padding: 16px 20px;
+  border-top: 1px solid #d1d5db;
+  border-bottom: 1px solid #d1d5db;
+}
+
+.job-table td:first-child {
+  border-left: 1px solid #d1d5db;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
+
+.job-table td:last-child {
+  border-right: 1px solid #d1d5db;
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+  text-align: right;
+}
+
+.job-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.job-location {
+  margin-top: 4px;
+  font-size: 14px;
+  color: #374151;
+}
+
+.applicant-count {
+  font-size: 14px;
+  color: #1f2937;
+  white-space: nowrap;
+}
+
+.applicant-count strong {
+  font-size: 15px;
+  color: #ea580c; 
+}

@@ -1,0 +1,39 @@
+.job-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.job-card {
+  /* background-color: #d7d7d7; */
+  background : linear-gradient(145deg, white,#908ba6);
+  padding: 24px;
+  border-radius: 12px;
+  color: #495657;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.job-card h2 {
+  color: #495657;
+  margin-bottom: 12px;
+}
+
+.job-card p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+.job-card button {
+  margin-top: 16px;
+  padding: 10px 16px;
+  background-color: #585565;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.job-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6);
+}

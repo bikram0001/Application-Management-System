@@ -1,0 +1,48 @@
+.side-nav-container {
+  width: 15vw;
+  height: 100vh;
+  background-color: #ffffff;
+  box-shadow: 2px 0px 10px rgba(0, 0, 0, 0.05);
+}
+
+.logo-text {
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 45px;
+  color: rgba(186, 81, 18, 1);
+  text-align: center;
+  padding: 20px 0;
+}
+
+.nav-items {
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+  padding: 0 10px;
+}
+
+.dashboard,
+.active,
+.completed {
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 20px;
+  color: rgba(37, 24, 20, 1);
+  width: 100%;
+  padding: 10px 0;
+  text-align: center;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.dashboard:hover,
+.active:hover,
+.completed:hover {
+  background-color: rgba(237, 176, 70, 0.3);
+}
+
+.router-link-active {
+  background-color: rgba(237, 176, 70, 1);
+  color: #ffffff;
+}

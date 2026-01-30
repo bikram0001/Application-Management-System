@@ -1,0 +1,93 @@
+<div class="job-applications-container">
+
+  <h2 class="page-title">Job Applications</h2>
+
+  <div class="status-pane">
+
+    <div
+      class="status-tab"
+      [class.active]="selectedTab === 'ALL'"
+      (click)="onTabChange('ALL')">
+      All
+    </div>
+
+    <div
+      class="status-tab under-review"
+      [class.active]="selectedTab === 'UnderReview'"
+      (click)="onTabChange('UnderReview')">
+      Under Review
+    </div>
+
+    <div
+      class="status-tab selected"
+      [class.active]="selectedTab === 'Selected'"
+      (click)="onTabChange('Selected')">
+      Selected
+    </div>
+
+    <div
+      class="status-tab rejected"
+      [class.active]="selectedTab === 'Rejected'"
+      (click)="onTabChange('Rejected')">
+      Rejected
+    </div>
+
+  </div>
+
+  <div class="bulk-actions">
+
+    <button
+      class="btn under-review-btn"
+      (click)="updateApplicationStatus(ApplicationStatus.UnderReview)">
+      Mark Under Review
+    </button>
+
+    <button
+      class="btn selected-btn"
+      (click)="updateApplicationStatus(ApplicationStatus.Selected)">
+      Mark Selected
+    </button>
+
+    <button
+      class="btn rejected-btn"
+      (click)="updateApplicationStatus(ApplicationStatus.Rejected)">
+      Mark Rejected
+    </button>
+
+  </div>
+
+  <table class="applications-table">
+    <thead>
+      <tr>
+        <th class="checkbox-col">
+          <input type="checkbox" (change)="toggleSelectAll($event)" />
+        </th>
+        <th>Applicant Name</th>
+        <th>Email</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let application of applications">
+        <td class="checkbox-col">
+          <input
+            type="checkbox"
+            [(ngModel)]="application.checked" />
+        </td>
+
+        <td>{{ application.applicantName }}</td>
+        <td>{{ application.email }}</td>
+
+        <td>
+          <span
+            class="status-text"
+            [ngClass]="application.statusName.toLowerCase()">
+            {{ application.statusName }}
+          </span>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+</div>
